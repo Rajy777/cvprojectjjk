@@ -2,11 +2,13 @@
 
 A real-time **Jujutsu Kaisen** hand-tracking & AR VFX engine that runs **100% client-side in the browser** on phones, tablets, and laptops—with zero backend servers, zero installs, and complete privacy. The original Python desktop engine is preserved in [`desktop-python/`](./desktop-python/).
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Deploy%20to%20Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/new)
+> **Live App:** [https://cvprojectjjk-lxp3.vercel.app/](https://cvprojectjjk-lxp3.vercel.app/)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-cvprojectjjk--lxp3.vercel.app-000000?style=for-the-badge&logo=vercel)](https://cvprojectjjk-lxp3.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-38bdf8?style=for-the-badge)](./LICENSE)
 [![Client-Side Only](https://img.shields.io/badge/Privacy-100%25%20On--Device-10b981?style=for-the-badge)](#privacy--local-processing)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FRajy777%2Fjjk&root-directory=web)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FRajy777%2Fcvprojectjjk&root-directory=web)
 
 > **Vercel Root Directory:** Set **Root Directory** to `web` when deploying. `web/vercel.json` already configures SPA fallback rewrites and `Permissions-Policy: camera=(self), microphone=(self)`.
 
