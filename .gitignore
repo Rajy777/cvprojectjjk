@@ -1,8 +1,31 @@
+# Node / Vite / Web
 node_modules/
-build/
 dist/
+dist-ssr/
+build/
 coverage/
-.DS_Store
-*.log
-.env*
+*.local
+.vercel/
+.env
+.env.*
 !.env.example
+
+# Python / Desktop
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+desktop-python/assets/sounds/*.wav
+desktop-python/gesture_data.npz
+desktop-python/gesture_model.pkl
+desktop-python/gesture_model.onnx
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

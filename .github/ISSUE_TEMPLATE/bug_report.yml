@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a bug in the web app or desktop Python engine
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected Area
+      options:
+        - Web App (web/)
+        - Desktop Python (desktop-python/)
+        - Deployment / Vercel
+        - Documentation
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open the app
+        2. Tap 'Start with Camera' or 'Touch-Only Mode'
+        3. Trigger ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Device & Browser / Python Version
+      placeholder: "e.g. iPhone 15 Safari 18, Chrome 131 Windows, Python 3.11"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console Errors / Logs (optional)
+      render: shell
